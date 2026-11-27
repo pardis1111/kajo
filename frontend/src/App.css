@@ -3065,3 +3065,178 @@ button {
     font-size: 27px;
   }
 }
+
+
+
+
+/* ===== Kajo Premium Footer ===== */
+
+.site-footer {
+  width: 100%;
+  padding: 65px 6% 25px;
+  background: #F7F0E6;
+  border-top: 1px solid #E7DCCE;
+  color: #38271F;
+}
+
+.footer-inner {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: block;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 45px;
+}
+
+.footer-brand .logo {
+  display: inline-block;
+  font-size: 34px;
+  font-weight: 800;
+  color: #38271F;
+  text-decoration: none;
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  max-width: 260px;
+  color: #756459;
+  font-size: 14px;
+  line-height: 2.2;
+  margin: 0 0 18px;
+}
+
+.footer-motto {
+  display: inline-block;
+  color: #A95743;
+  font-size: 12px;
+  font-weight: 700;
+  direction: ltr;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-column h3 {
+  color: #38271F;
+  font-size: 15px;
+  font-weight: 800;
+  margin: 8px 0 10px;
+}
+
+.footer-column a {
+  color: #756459;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.footer-column a:hover {
+  color: #A95743;
+  transform: translateX(-4px);
+}
+
+.footer-bottom {
+  border-top: 1px solid #E7DCCE;
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #8A796D;
+  font-size: 12px;
+  line-height: 2;
+}
+
+/* Responsive Footer */
+
+@media (max-width: 1000px) {
+  .footer-top {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-footer {
+    padding: 45px 7% 22px;
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 15px;
+  }
+
+  .footer-column h3 {
+    font-size: 13px;
+  }
+
+  .footer-column a {
+    font-size: 12px;
+  }
+}
+
+
+
+
+/* Kajo logo leaf */
+.kajo-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kajo-leaf-icon {
+  width: 23px;
+  height: 23px;
+  color: #747653;
+}
+
+/* Kajo navigation icons */
+.kajo-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kajo-nav .nav-icon {
+  font-size: 18px;
+  color: #A95743;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.kajo-nav a:hover .nav-icon {
+  transform: translateY(-2px);
+}
+
+.kajo-nav a.active .nav-icon {
+  color: #747653;
+}

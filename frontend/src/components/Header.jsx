@@ -37,17 +37,48 @@ function Header() {
 
         {/* Logo */}
         <NavLink to="/" className="logo kajo-logo">
-          کاجو
+         <svg
+          className="kajo-leaf-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+          >
+        <path d="M20 4C11 4 5 7 5 14c0 3.3 2.2 5 5 5 7 0 10-7 10-15Z" />
+        <path d="M3 21c3-5 7-8 13-11" />
+        </svg>
+        <span>کاجو</span>
         </NavLink>
 
-        {/* Navigation */}
         <nav className="main-nav kajo-nav">
-          <NavLink to="/" end>خانه</NavLink>
-          <NavLink to="/discover">کشف سرگرمی‌ها</NavLink>
-          <NavLink to="/learning">یادگیری</NavLink>
-          <NavLink to="/shop">فروشگاه</NavLink>
-          <NavLink to="/community">اجتماع</NavLink>
-        </nav>
+  <NavLink to="/" end>
+    <span className="nav-icon">⌂</span>
+    خانه
+  </NavLink>
+
+  <NavLink to="/discover">
+    <span className="nav-icon">✿</span>
+    کشف سرگرمی‌ها
+  </NavLink>
+
+  <NavLink to="/learning">
+    <span className="nav-icon">✎</span>
+    یادگیری
+  </NavLink>
+
+  <NavLink to="/shop">
+    <span className="nav-icon">♧</span>
+    فروشگاه
+  </NavLink>
+
+  <NavLink to="/community">
+    <span className="nav-icon">♡</span>
+    اجتماع
+  </NavLink>
+</nav>
 
         {/* Header Actions */}
         <div className="header-actions kajo-header-actions">

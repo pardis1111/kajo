@@ -1,59 +1,12 @@
 
+
+
+
+import { courses } from '../data/courses'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 
-const courses = [
-  {
-    id: 1,
-    title: 'آموزش قلاب‌بافی از صفر',
-    category: 'بافتنی',
-    level: 'مبتدی',
-    duration: '۶ جلسه',
-    icon: '🧶',
-    description: 'آشنایی با ابزار، نخ‌ها و بافت‌های پایه برای شروع قلاب‌بافی.',
-    lessons: ['آشنایی با ابزار و نخ', 'یادگیری زنجیره و حلقه', 'بافت پایه و ساده', 'ساخت اولین اثر'],
-  },
-  {
-    id: 2,
-    title: 'مقدمات سفالگری',
-    category: 'سفال',
-    level: 'مبتدی',
-    duration: '۵ جلسه',
-    icon: '🏺',
-    description: 'با ابزار و تکنیک‌های اولیه کار با گل آشنا شو.',
-    lessons: ['آشنایی با گل و ابزار', 'آماده‌سازی گل', 'شکل‌دهی دستی', 'ساخت یک ظرف ساده'],
-  },
-  {
-    id: 3,
-    title: 'نقاشی آبرنگ',
-    category: 'نقاشی',
-    level: 'متوسط',
-    duration: '۸ جلسه',
-    icon: '🎨',
-    description: 'تکنیک‌های ترکیب رنگ و اجرای نقاشی با آبرنگ را تمرین کن.',
-    lessons: ['شناخت رنگ‌ها', 'کنترل آب و رنگ', 'ترکیب رنگ‌ها', 'اجرای یک اثر کامل'],
-  },
-  {
-    id: 4,
-    title: 'شمع‌سازی مقدماتی',
-    category: 'شمع‌سازی',
-    level: 'مبتدی',
-    duration: '۴ جلسه',
-    icon: '🕯️',
-    description: 'ساخت شمع‌های ساده با رنگ و رایحه دلخواه.',
-    lessons: ['آشنایی با مواد اولیه', 'آماده‌سازی فتیله', 'ذوب و ترکیب مواد', 'قالب‌گیری شمع'],
-  },
-  {
-    id: 5,
-    title: 'بافت کیف با قلاب',
-    category: 'بافتنی',
-    level: 'متوسط',
-    duration: '۷ جلسه',
-    icon: '👜',
-    description: 'یک کیف کاربردی و زیبا را با تکنیک‌های قلاب‌بافی بساز.',
-    lessons: ['انتخاب نخ و قلاب', 'بافت بدنه کیف', 'ساخت دسته‌ها', 'اتصال و تکمیل کیف'],
-  },
-]
+
 
 const categories = ['همه دسته‌ها', 'بافتنی', 'سفال', 'نقاشی', 'شمع‌سازی']
 const levels = ['همه سطوح', 'مبتدی', 'متوسط']
@@ -224,7 +177,7 @@ function Learning() {
                     <h4>مراحل این مسیر آموزشی</h4>
                     <ol>
                       {course.lessons.map((lesson, index) => (
-                        <li key={index}>{lesson}</li>
+                        <li key={index}>{lesson.title}</li>
                       ))}
                     </ol>
                     <p className="course-note">
